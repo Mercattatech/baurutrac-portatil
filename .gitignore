@@ -1,0 +1,12 @@
+# Bancos de dados e backups locais (podem conter contas e dados pessoais)
+dados/
+backups/
+*.sqlite3
+*.sqlite3-*
+
+# Configuração da máquina
+config_local.json
+
+# Python
+__pycache__/
+*.pyc
